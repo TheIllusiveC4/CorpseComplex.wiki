@@ -1,1 +1,1 @@
-Welcome to the CorpseRun wiki!
+Welcome to the Corpse Complex wiki!
