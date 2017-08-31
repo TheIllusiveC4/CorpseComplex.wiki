@@ -2,6 +2,11 @@
 * Overview
 * Configuration Options
    * Selective Keep Inventory
+   * Durability and Energy Loss
+   * Random Drop and Destroy Chances
+   * Essential and Cursed Items
+   * Soulbound
+        * WIP
 
 # Overview
 With the inventory module, you can control almost all aspects of what happens to the items in your inventory upon death. The vanilla Minecraft behavior has all items simply drop upon death. With Corpse Complex, you can implement features such as keeping only armor upon death and dropping everything else, or keeping everything but introducing a 50% durability loss to all items, and much much more. 
