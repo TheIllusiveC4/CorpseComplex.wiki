@@ -12,6 +12,6 @@ Set to true to keep hotbar items on death. These are all of the items placed in 
 ### Keep Mainhand
 Set to true to keep the mainhand item on death. This is the item the player has selected in his hotbar upon death.
 ### Keep Offhand
-Set to true to keep the offhand item on death. This is the item placed in the player's offhand slot upon death.
+Set to true to keep the offhand item on death. This is the item in the player's offhand slot upon death.
 ### Keep Main Inventory
-Set to true to keep the main inventory on death. These are all of the items that are part of the vanilla 27 slots that make up the primary inventory, not including the hotbar, armor, or offhand items.
+Set to true to keep the main inventory on death. These are all of the items that are part of the vanilla 27 slots that make up the primary inventory, which do not include the hotbar, armor, or offhand items.
