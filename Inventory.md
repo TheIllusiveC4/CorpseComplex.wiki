@@ -14,8 +14,10 @@ With the inventory module, you can control almost all aspects of what happens to
 
 The inventory module has an optional sub-module called Soulbound, giving you access to an enchantment of the same name that lets you save certain items regardless of the mod's other settings. This enchantment can be completely customized to determine how powerful it is and its ease of access to players.
 
-# Configuration Options <a id="config"></a>
-## Selective Keep Inventory <a id="keepinv"></a>
+<a id="config"></a>
+# Configuration Options
+<a id="keepinv"></a>
+## Selective Keep Inventory
 ### Keep Armor
 Set to true to keep armor on death. Armor means helmet, chestplate, leggings, and boots.
 ### Keep Hotbar
@@ -27,7 +29,8 @@ Set to true to keep the offhand item on death. This is the item in the player's 
 ### Keep Main Inventory
 Set to true to keep the main inventory on death. These are all of the items that are part of the vanilla 27 slots that make up the primary inventory, which do not include the hotbar, armor, or offhand items.
 
-## Durability and Energy Loss <a id="loss"></a>
+<a id="loss"></a>
+## Durability and Energy Loss
 ### Durability Loss on Kept Items
 The durability loss, expressed as a percent value between 0.0 and 1.0, that will apply to any kept items upon death.
 ### Durability Loss on Drops
@@ -37,13 +40,15 @@ The energy drained, expressed as a percent value between 0.0 and 1.0, from any k
 ### Energy Drain on Drops
 The same as above, except for dropped items.
 
-## Random Drop and Destroy Chances <a id="random"></a>
+<a id="random"></a>
+## Random Drop and Destroy Chances
 ### Random Drop Chance
 The random chance, expressed as a percent value between 0.0 and 1.0, that any kept items are instead dropped as usual.
 ### Random Destroy Chance
 The random chance, expressed as a percent value between 0.0 and 1.0, that any dropped items will instead be destroyed. This effect applies after determining the above random drop chance.
 
-## Essential and Cursed Items <a id="list"></a>
+<a id="list"></a>
+## Essential and Cursed Items
 ### Essential Items
 A list of items, with each item expressed as their registry name (i.e. "minecraft:stone"), that will always be kept regardless of the other settings.
 ### Cursed Items
@@ -51,5 +56,6 @@ The same as above, except these items will always be dropped instead. Note that 
 ### Destroy Cursed
 Set to true to destroy cursed items upon death rather than simply dropping them.
 
-## Soulbound <a id="soulbound"></a>
+<a id="soulbound"></a>
+## Soulbound
 WIP
