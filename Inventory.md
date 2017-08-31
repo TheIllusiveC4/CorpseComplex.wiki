@@ -15,3 +15,13 @@ Set to true to keep the mainhand item on death. This is the item the player has 
 Set to true to keep the offhand item on death. This is the item in the player's offhand slot upon death.
 ### Keep Main Inventory
 Set to true to keep the main inventory on death. These are all of the items that are part of the vanilla 27 slots that make up the primary inventory, which do not include the hotbar, armor, or offhand items.
+
+## Durability and Energy Loss
+### Durability Loss on Kept Items
+The durability loss, expressed as a percent value between 0.0 and 1.0, that will apply to any kept items upon death.
+### Durability Loss on Drops
+The same as above, except for dropped items.
+### Energy Drain on Kept Items
+The energy drained, expressed as a percent value between 0.0 and 1.0, from any kept items upon death.
+### Energy Drain on Drops
+The same as above, except for dropped items.
