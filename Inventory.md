@@ -3,7 +3,7 @@ With the inventory module, you can control almost all aspects of what happens to
 
 The inventory module has an optional sub-module called Soulbound, giving you access to an enchantment of the same name that lets you save certain items regardless of the mod's other settings. This enchantment can be completely customized to determine how powerful it is and its ease of access to players.
 
-[test][[https://github.com/TheIllusiveC4/CorpseComplex/wiki/Inventory|Soulbound]]
+[Soulbound](#soulbound)
 
 # Configuration Options
 ## Selective Keep Inventory
@@ -42,5 +42,5 @@ The same as above, except these items will always be dropped instead. Note that 
 ### Destroy Cursed
 Set to true to destroy cursed items upon death rather than simply dropping them.
 
-## Soulbound
+## Soulbound <a id="soulbound"></a>
 WIP
