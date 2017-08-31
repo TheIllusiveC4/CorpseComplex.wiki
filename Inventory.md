@@ -6,4 +6,12 @@ The inventory module has an optional sub-module called Soulbound, giving you acc
 # Configuration Options
 ## Selective Keep Inventory
 ### Keep Armor
-### Keep 
+Set to true to keep armor on death. Armor means helmet, chestplate, leggings, and boots.
+### Keep Hotbar
+Set to true to keep hotbar items on death. These are all of the items placed in a player's hotbar upon death. Note that this does **NOT** include the mainhand item. The mainhand item obeys its own configuration value.
+### Keep Mainhand
+Set to true to keep the mainhand item on death. This is the item the player has selected in his hotbar upon death.
+### Keep Offhand
+Set to true to keep the offhand item on death. This is the item placed in the player's offhand slot upon death.
+### Keep Main Inventory
+Set to true to keep the main inventory on death. These are all of the items that are part of the vanilla 27 slots that make up the primary inventory, not including the hotbar, armor, or offhand items.
