@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/TheIllusiveC4/CorpseComplex/wiki)
 ### Features
 Modules
 * Inventory
