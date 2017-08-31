@@ -4,5 +4,6 @@ With the inventory module, you can control almost all aspects of what happens to
 The inventory module has an optional sub-module called Soulbound, giving you access to an enchantment of the same name that lets you save certain items regardless of the mod's other settings. This enchantment can be completely customized to determine how powerful it is and its ease of access to players.
 
 # Configuration Options
-
-## Keep (Armor/Hotbar/Mainhand/Offhand/Main Inventory)
+## Selective Keep Inventory
+### Keep Armor
+### Keep 
