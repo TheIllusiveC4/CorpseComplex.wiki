@@ -9,5 +9,6 @@
 [Supported Mods](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Supported-Mods)
 * [Mod Inventories](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Mod-Inventories)
 * [Mod Stats](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Mod-Stats)
+* [Others](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Other-Mods)
 
 ### [Compatibility List](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Compatibility-List)
