@@ -1,3 +1,5 @@
+# Overview
+This is a list of mods that add stats that are supported by Corpse Complex. These mods all add additional stats or attributes to the player which could keep their values on death when supported.
 # List of Supported Mod Stats
 * Tough as Nails by Glitchfiend, Adubbz, and Forstride
 # Configuration Options
