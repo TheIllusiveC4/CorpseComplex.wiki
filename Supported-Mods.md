@@ -11,5 +11,5 @@ Corpse Complex supports a wide variety of mods. If you encounter a mod that Corp
 * Advanced Inventory by CubeX2
 ### Mod Stats
 * Tough as Nails by Glitchfiend, Adubbz, and Forstride
-### Other Mods
+### Mod Foods
 * Pam's Harvestcraft by MatrexsVigil
