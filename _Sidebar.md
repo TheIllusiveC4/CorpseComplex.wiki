@@ -3,8 +3,8 @@
 Modules
 * [Inventory](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Inventory)
 * [Experience](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Experience)
-* Hunger
-* Respawn Effects
+* [Hunger](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Hunger)
+* [Respawn Effects](https://github.com/TheIllusiveC4/CorpseComplex/wiki/RespawnEffects)
 
 Compatibility
 * Mod Inventories
