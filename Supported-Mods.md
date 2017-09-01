@@ -2,12 +2,12 @@ Corpse Complex supports a wide variety of mods. If you encounter a mod that Corp
 
 # List of Supported Mods
 ### Mod Inventories
-*Baubles by Azanor
-*Wearable Backpacks by copygirl
-*Cosmetic Armor Reworked by ZLainSama
-*Overpowered Inventory by Lothrazar
-*RPG Inventory by Subaraki
-*Thut Wearables by Thutmose
-*Advanced Inventory by CubeX2
+* Baubles by Azanor
+* Wearable Backpacks by copygirl
+* Cosmetic Armor Reworked by ZLainSama
+* Overpowered Inventory by Lothrazar
+* RPG Inventory by Subaraki
+* Thut Wearables by Thutmose
+* Advanced Inventory by CubeX2
 ### Mod Stats
-*Tough as Nails by Glitchfiend, Adubbz, and Forstride
+* Tough as Nails by Glitchfiend, Adubbz, and Forstride
