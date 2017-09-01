@@ -12,4 +12,4 @@ Corpse Complex supports a wide variety of mods. If you encounter a mod that Corp
 ### Mod Stats
 * Tough as Nails by Glitchfiend, Adubbz, and Forstride
 ### Mod Foods
-* Pam's Harvestcraft by MatrexsVigil
+* Cakes from Pam's Harvestcraft by MatrexsVigil
