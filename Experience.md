@@ -14,6 +14,7 @@ Set to true to keep all of a player's experience on death. No experience is lost
 The experience lost, expressed as a percent value between 0.0 and 1.0, from the player upon death.
 ### Recoverable XP Percent
 The amount of experience recoverable, expressed as a percent value between 0.0 and 1.0, from experience orbs upon death. This option controls the experience orb generation on death. The percent value is taken from the total amount of experience the player actually loses, determined by the "Lost XP Percent" value.  
+  
 Example:  
 **Situation**: Player dies with 100 XP    
 **Lost XP Percent**: 1.0    
