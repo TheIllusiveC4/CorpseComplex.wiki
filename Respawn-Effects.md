@@ -1,6 +1,7 @@
 # Table of Contents
 * [Overview](#overview)
 * [Configuration Options](#config)
+    * [Custom Respawn Effect](#custom)
 
 <a id="overview"></a>
 # Overview
@@ -16,6 +17,7 @@ A list of effects to apply to players on respawn that are curable through the "C
 A list of items, with each item expressed as their registry name (i.e. "minecraft:milk_bucket"), that can cure the effects listed in the "Curable Respawn Effects" option. Generally, only food and similar items can be used for this list. If this list is empty, there will be no distinction between using the "Curable Respawn Effects" list and the "Uncurable Respawn Effects" list.
 ### Uncurable Respawn Effects
 The same as the "Curable Respawn Effects" option except these effects cannot be cured by any means. Players subjected to these effects must wait out their duration.
+<a id="custom"></a>
 ## Custom Respawn Effect
 ### Duration
 A whole number between 0 and 1600 that defines the amount of seconds this effect lasts.
