@@ -6,8 +6,8 @@
 * [Hunger](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Hunger)
 * [Effects](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Effects)
 
-Supported Mods
-* Mod Inventories
-* Mod Stats
+[Supported Mods](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Supported-Mods)
+* [Mod Inventories](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Mod-Inventories)
+* [Mod Stats](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Mod-Stats)
 
 ### [Compatibility List](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Compatibility-List)
