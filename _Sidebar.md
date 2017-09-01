@@ -2,7 +2,7 @@
 ### Features
 Modules
 * [Inventory](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Inventory)
-* Experience
+* [Experience](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Experience)
 * Hunger
 * Respawn Effects
 
