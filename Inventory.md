@@ -5,14 +5,13 @@
    * [Durability and Energy Loss](#loss)
    * [Random Drop and Destroy Chances](#random)
    * [Essential and Cursed Items](#list)
-   * [Soulbound](#soulbound)
-        * WIP
+   * [Soulbinding](#soulbound)
 
 <a id="overview"></a>
 # Overview
 With the inventory module, you can control almost all aspects of what happens to the items in your inventory upon death. The vanilla Minecraft behavior has all items simply drop upon death. With Corpse Complex, you can implement features such as keeping only armor upon death and dropping everything else, or keeping everything but introducing a 50% durability loss to all items, and much much more. 
 
-The inventory module has an optional sub-module called Soulbound, giving you access to an enchantment of the same name that lets you save certain items regardless of the mod's other settings. This enchantment can be completely customized to determine how powerful it is and its ease of access to players.
+The inventory module has an optional sub-module called Soulbinding, giving you access to an enchantment of the same name that lets you save certain items regardless of the mod's other settings. This enchantment can be completely customized to determine how powerful it is and its ease of access to players.
 
 <a id="config"></a>
 # Configuration Options
@@ -57,5 +56,26 @@ The same as above, except these items will always be dropped instead. Note that 
 Set to true to destroy cursed items upon death rather than simply dropping them.
 
 <a id="soulbound"></a>
-## Soulbound
-WIP
+## Soulbinding
+### Max Level
+The maximum level, from 1 to 5, that the enchantment has. If the maximum level is set to 1, the enchantment will not show any level.
+### Chance to Drop Level on Saved Item
+The chance, expressed as a percent value between 0.0 and 1.0, that using this enchantment to save an item on death will result in the item dropping a level in the enchantment. If the enchantment level is 1 prior to this, then it will be removed from the item entirely. Note that if any other factors remove the need to use the enchantment at all, such as the item not being set to drop regardless, then this chance does not activate and the item will retain its enchantment level.
+### Base Save Probability
+The chance, expressed as a percent value between 0.0 and 1.0, that the enchantment will save an item on death.
+### Extra Save Probability Per Level
+The chance, expressed as a percent value between 0.0 and 1.0, that each level in the enchantment will add to the base save probability.
+
+Example:  
+**Situation**: Player dies with an item that has Soulbinding IV 
+**Base Save Probability**: 0.5    
+**Extra Save Probability Per Level**: 0.1
+
+The Soulbinding enchantment is set to have a base save probability of 50%, which becomes 50% + 10% x 3 = 80% at Soulbinding IV. So the item has a total of 80% chance to be saved on death.    
+
+### Can Apply at Enchanting Table
+Set to true to allow players the ability to apply this enchantment at enchantment tables. When set to false, players will need to find this as loot or through other means.
+### Allowed on Books
+Set to true to allow players the ability to enchant this on books. This does not prevent the enchantment from being found on books, it just enables/disables the ability to enchant them on books.
+### Rarity
+A list of four valid values (COMMON, UNCOMMON, RARE, VERY_RARE) that sets the rarity of the enchantment. This is a value that applies for loot tables and calculating enchantment costs.
