@@ -68,6 +68,7 @@ The chance, expressed as a percent value between 0.0 and 1.0, that each level in
 
 Example:  
 **Situation**: Player dies with an item that has Soulbinding IV
+
 **Base Save Probability**: 0.5    
 **Extra Save Probability Per Level**: 0.1
 
