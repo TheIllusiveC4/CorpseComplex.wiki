@@ -11,6 +11,8 @@ The respawn effects module has a sub-module called "Custom Respawn Effect", whic
 
 <a id="config"></a>
 # Configuration Options
+### Enable Respawn Effects Module
+Set to true to enable the respawn effects module and all of its features. This needs to be activated for the features in this module to work, regardless of their config settings.
 ### Curable Respawn Effects
 A list of effects to apply to players on respawn that are curable through the "Curative Items" list of items. The format for each entry in this list is "[potion name] [duration(seconds)] [power]". For example, an entry of "minecraft:regeneration 30 2" will give players on respawn a vanilla Regeneration II potion effect lasting 30 seconds. Note that the highest available amount of duration is 1600 seconds (roughly 27 minutes), and the highest available amount of power is 4.
 ### Curative Items
