@@ -15,6 +15,8 @@ The inventory module has an optional sub-module called Soulbinding, giving you a
 
 <a id="config"></a>
 # Configuration Options
+### Enable Inventory Module
+Set to true to enable the inventory module and all of its features. This needs to be activated for the features in this module to work, regardless of their config settings.
 <a id="keepinv"></a>
 ## Selective Keep Inventory
 ### Keep Armor
