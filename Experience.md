@@ -8,6 +8,8 @@ With the experience module, you can control what happens to a player's experienc
 
 <a id="config"></a>
 # Configuration Options
+### Enable Experience Module
+Set to true to enable the experience module and all of its features. This needs to be activated for the features in this module to work, regardless of their config settings.
 ### Keep XP
 Set to true to keep all of a player's experience on death. No experience is lost on death, the player will respawn with the same amount of experience as before, and no experience orbs will be generated at all.
 ### Lost XP Percent
