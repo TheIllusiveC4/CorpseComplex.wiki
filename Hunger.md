@@ -8,6 +8,8 @@ With the hunger module, you can control what hunger values a player keeps upon d
 
 <a id="config"></a>
 # Configuration Options
+### Enable Hunger Module
+Set to true to enable the hunger module and all of its features. This needs to be activated for the features in this module to work, regardless of their config settings.
 ### Keep Food Level
 Set to true to keep player food levels upon death. The player will respawn with the same amount of hunger as they had before.
 ### Keep Saturation
