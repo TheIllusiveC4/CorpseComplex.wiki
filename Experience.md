@@ -14,6 +14,8 @@ Set to true to enable the experience module and all of its features. This needs 
 Set to true to keep all of a player's experience on death. No experience is lost on death, the player will respawn with the same amount of experience as before, and no experience orbs will be generated at all.
 ### Lost XP Percent
 The experience lost, expressed as a percent value between 0.0 and 1.0, from the player upon death.
+### Maximum Recoverable XP
+The maximum amount of experience recoverable, expressed as the raw value of experience between 0 and 10,000. This option allows you to set a maximum amount of experience that players can recover regardless of how many experience orbs are dropped. Setting this to 0 will disable the cap.
 ### Recoverable XP Percent
 The amount of experience recoverable, expressed as a percent value between 0.0 and 1.0, from experience orbs upon death. This option controls the experience orb generation on death. The percent value is taken from the total amount of experience the player actually loses, determined by the "Lost XP Percent" value.  
   
