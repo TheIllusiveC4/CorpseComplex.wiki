@@ -14,7 +14,7 @@ The respawn effects module has a sub-module called "Custom Respawn Effect", whic
 ### Enable Respawn Effects Module
 Set to true to enable the respawn effects module and all of its features. This needs to be activated for the features in this module to work, regardless of their config settings.
 ### Curable Respawn Effects
-A list of effects to apply to players on respawn that are curable through the "Curative Items" list of items. The format for each entry in this list is "[potion name] [duration(seconds)] [power]". For example, an entry of "minecraft:regeneration 30 2" will give players on respawn a vanilla Regeneration II potion effect lasting 30 seconds. Note that the highest available amount of duration is 1600 seconds (roughly 27 minutes), and the highest available amount of power is 4.
+A list of effects to apply to players on respawn that are curable through the "Curative Items" list of items. The format for each entry in this list is "[potion name] [duration(seconds)] [power]". For example, an entry of "minecraft:regeneration 30 2" will give players on respawn a vanilla Regeneration II potion effect lasting 30 seconds. Note that the highest available amount of duration is 1600 seconds (roughly 27 minutes), and the highest available amount of power is 10.
 ### Curative Items
 A list of items, with each item expressed as their registry name (i.e. "minecraft:milk_bucket"), that can cure the effects listed in the "Curable Respawn Effects" option. Generally, only food and similar items can be used for this list. If this list is empty, there will be no distinction between using the "Curable Respawn Effects" list and the "Uncurable Respawn Effects" list.
 ### Uncurable Respawn Effects
